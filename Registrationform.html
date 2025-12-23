@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sky Institute Sign up Page</title>
+    <style>
+        body {
+            background-image: url(R.jpg);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            
+        }
+
+        h2 {
+            color: white;
+            margin-top: 30px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: 40px auto;
+            background-color: black;
+        }
+
+        .form-title {
+            background-color:gray;
+            color:white;
+            font-size: 20px;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        form table {
+            width: 100%;
+            color: yellow;
+            border-collapse: collapse;
+        }
+        .text{
+            background-color: yellow;
+            color: black;
+        
+        }
+
+        td {
+            padding: 12px;
+            color: yellow;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="number"]{
+            width: 95%;
+            padding: 5px;
+            border:none ;
+        }
+
+        .gender {
+            color: white;
+        }
+
+        .button {
+            background-color: yellow;
+            padding: 10px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 5px 15px;
+            
+            background-color: white;
+            color: black;
+            font-weight: bold;
+            margin: 5px ;
+            
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <h2><i>Registration Form</i></h2>
+
+    <div class="form-container">
+        <div class="form-title">Sky Institute Sign up Page</div>
+        <div class="text">SIGN UP</div>
+        <form>
+            <table>
+                <tr>
+                    <td><b>Name :</b></td>
+                    <td><input type="text" name="name"></td>
+                </tr>
+                <tr>
+                    <td><b>Mobile Number :</b></td>
+                    <td><input type="number" name="mobile"></td>
+                </tr>
+                <tr>
+                    <td><b>Gender</b></td>
+                    <td class="gender">
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Date Of Birth</b></td>
+                    <td><input type="date" name="dob"></td>
+                </tr>
+            </table>
+
+            <div class="button">
+                <input type="submit" value="Submit"><br>
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

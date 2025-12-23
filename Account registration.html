@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        form {
+            background-color: white;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 25px 35px;
+            border-radius: 12px;
+            
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 12px;
+            width: 100%;
+            font-size: 20px;
+            margin-bottom: 25px;
+            border: none;
+            border-radius: 6px;
+    
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+            color:black;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        input[type="date"] {
+            background-color: skyblue;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            padding: 8px;
+            width: 100%;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .heading,
+        .highlight,
+        .section,
+        .text,
+        .data {
+            display: flex;
+            gap: 20px;
+        }
+
+
+        .title {
+            width: 100%;
+        }
+
+        .title input {
+            width: 100%;
+        }
+
+        .radio-group {
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+
+        .radio-group label {
+            font-weight: normal;
+            margin-right: 20px;
+            display: contents;
+            gap: 10px;
+        }
+
+        .currency-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .currency-group input[type="text"] {
+            width: 100px;
+        }
+
+        p {
+            color:black;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <button type="button">Account Registration Form</button>
+
+        <div class="heading">
+            <div>
+                <label for="Full Name">Full Name</label>
+                <input type="text">
+            </div>
+            <div>
+                <label for="Date Of Birth">Date of Birth</label>
+                <input type="date">
+            </div>
+        </div>
+
+        <div class="highlight">
+            <div>
+                <label for="phone number">Phone Number</label>
+                <input type="number">
+            </div>
+            <div>
+                <label for="email address">Email Address</label>
+                <input type="email">
+            </div>
+        </div>
+
+        <div class="title">
+            <label for="Residential address">Residential Address</label>
+            <input type="text">
+        </div>
+
+        <p>Preferred Account Type</p>
+        <div class="radio-group">
+            <input type="radio" name="preferred account type" value="savings"> Savings
+            <input type="radio" name="preferred account type" value="checking"> Checking
+            <input type="radio" name="preferred account type" value="joint account"> Joint Account
+        </div>
+
+        <p>Preferred Currency</p>
+        <div class="currency-group">
+            <label><input type="radio" name="preferred currency" value="USD"> USD</label>
+            <label><input type="radio" name="preferred currency" value="EUR"> EUR</label>
+            <label><input type="radio" name="preferred currency" value="other"> Other:</label>
+            <input type="text">
+        </div>
+
+        <div class="title">
+            <label for="initial deposit amount">Initial Deposit Amount</label>
+            <input type="number">
+        </div>
+
+        <div class="section">
+            <div>
+                <label for="ID type">ID Type</label>
+                <input type="text">
+            </div>
+            <div>
+                <label for="ID number">ID Number</label>
+                <input type="number">
+            </div>
+        </div>
+
+        <div class="text">
+            <div>
+                <label for="occupation">Occupation</label>
+                <input type="text">
+            </div>
+            <div>
+                <label for="employee Name">Employer Name</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <p>I confirm that the information provided is accurate and agree to the terms and conditions of the bank.</p>
+
+        <div class="data">
+            <div>
+                <label for="signature">Signature</label>
+                <input type="text">
+            </div>
+            <div>
+                <label for="Date">Date</label>
+                <input type="date">
+            </div>
+        </div>
+
+        <button type="button">National Bank</button>
+    </form>
+</body>
+</html>

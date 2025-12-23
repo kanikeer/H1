@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Exhibitor Registration</title>
+        <style>
+            label:hover{
+                color: burlywood;
+            }
+             input:required{
+                color: royalblue;
+            }
+            input:checked{
+                outline: 5px solid papayawhip;
+            }
+            input::placeholder{
+                color: chartreuse;
+            }
+            input::file-selector-button{
+                color: aqua;
+            }
+            [type]{
+                color: red;
+                background-color: yellow;
+            }
+            [placeholder]{
+                color: green;
+                background-color: indigo;
+            }
+            input[required]{
+                color: blue;
+                background-color: black;
+            }
+            h2:hover{
+                background-color: mediumblue;
+            }
+        </style>
+    </head>
+    <body>
+        <center>
+            <h2>Exhibitor Registration</h2>
+        </center>
+        <form>
+            <label for="prefix">prefix
+               <input type="text">
+            </label><br>
+            <label for="name">name
+                <input type="text" placeholder="Firstname" name="name" required>
+                <input type="text" placeholder="Lastname" name="name" required>
+            </label><br>
+            <label for="preferred pronouns">preferrd pronouns
+                <input type="text">
+            </label><br>
+            <label for="Email">Email
+                <input type="email" placeholder="sample@example.com">
+            </label><br>
+            <label for="Workphone">Workphone
+                <input type="number">
+            </label><br>
+            <label for="Cellphone">Cellphone
+                <input type="number">
+            </label><br>
+            <label for="Job Title">Job Title
+                <input type="text" placeholder="title" name="job title" required>
+            </label><br>
+            <label for="Company">Company
+                <input type="file">
+            </label><br>
+            <label for="Full business address">Full business address<br>
+                <input type="email">
+            </label><br>
+            <label for="Company website">Company website<br>
+                <input type="email">
+            </label><br>
+            <label for="Company description">Company description<br>
+                <input type="text">
+            </label><br>
+            <label for="product/services to exhibit">product/services to exhibit<br>
+                <input type="text">
+            </label><br>
+            <p>what type of booth do you like? </p>
+            <label><input type="radio" name="what type of booth do you like?" value="In person booth only"/>In person booth only
+            </label><br>
+            <label><input type="radio" name="what type of booth do you like?" value="virtual booth only"/>virtual booth only
+            </label><br>
+            <label><input type="radio" name="what type of booth do you like?" value="virtual & in person booth"/>virtual & in person booth
+            </label><br>
+            <label for="List your staff(name,email,phone)">List your staff(name,email,phone)<br>
+                <input type="text">
+            </label><br>
+            <label for="Competitiors you don't want be near">Competitiors you don't want be near<br>
+                <input type="text">
+            </label><br>
+            <button type="submit">submit</button>
+            <button type="reset">reset</button>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Image</title>
+        <style>
+        .box {
+            width: 300px;
+            height: 200px;
+            border: 2px solid black;
+            margin: 50px auto;
+            overflow:hidden; 
+        }
+        .box img {
+            width: 400px;   
+            height: 300px;
+            margin-left: -50px;  
+            margin-top: -50px;   
+            display: block;
+        }
+        .box img:hover {
+            margin-left: -100px; 
+            margin-top: -100px;  
+            cursor: zoom-in;
+        }
+        </style>
+    </head>
+    <body>
+        <div class="box">
+            <img src="photo1.jpg" alt="img">
+        </div>
+    </body>
+</html>

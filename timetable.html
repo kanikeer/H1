@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Time table</title>
+    </head>
+    <style>
+        body{
+            background-color:whitesmoke;
+        }
+        table,tr,th,td{
+            border: 1px solid black;
+            border-collapse: collapse; 
+            text-align: center;      }
+        
+        body:hover{
+            color: cornsilk;
+        }
+        tr:nth-of-type(even){
+            color: cadetblue;
+        }
+    </style>
+    <body>
+        <h2 style="text-align: center;"> Time Table</h2>
+        
+        <center>
+            <caption>student timetable</caption>
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Period 1<br>9:00 - 9.50</th>
+                <th>Period 2<br>9.50 - 10.40</th>
+                <th>Period 3<br>10.50 - 11.50</th>
+                <th rowspan="7">Lunch<br>11.50 - 12:40</th>
+                <th>Period 4<br>1.30 - 2.10</th>
+                <th>Period 5<br>2:20 - 3.10</th>
+                <th>period 6<br>3.10 - 4.00</th>
+            </tr>
+        <tr>
+           
+            <th>Monday</th>
+            <td colspan="2">Biology</td>
+            <td>Maths</td>
+            <td>physics</td>
+            <td>chemistry</td>
+            <td>English</td>
+        </tr>
+        <tr>
+            
+            <th>Tuesday</th>
+            <td>chemistry</td>
+            <td rowspan="2">physics</td>
+            <td>Tamil</td>
+            <td colspan="2">Maths</td>
+            <td rowspan="2">Biology</td>
+            
+        </tr>
+        <tr>
+        
+            <th>Wednesday</th>
+            <td rowspan="2">maths</td>
+            <td>chemistry</td>
+            <td>English</td>
+            <td>Tamil</td>
+            
+        </tr>
+        <tr>
+            
+            <th>Thursday</th>
+            <td>Biology</td>
+            <td>physics</td>
+            <td colspan="2">chemistry</td>
+            <td>English</td>
+        
+        </tr>
+        <tr>
+            
+            <th>Friday</th>
+            <td>chemistry</td>
+            <td>Maths</td>
+            <td>Tamil</td>
+            <td>English</td>
+            <td colspan="2">physics</td>
+        </tr>
+        <tr>
+            
+            <th>Saturday</th>
+            <td colspan="3">English</td>
+            <td>Tamil</td>
+            <td>chemistry</td>
+            <td>Maths</td>
+        </tr>
+    </table>
+        </center>
+        
+    </body>
+</html>

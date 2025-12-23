@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>simple layout</title>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: darkcyan;
+                color: white;
+                text-align: center;
+                margin: 0px;
+                padding: 0px;
+                
+                
+            }
+            .nav{
+                display: flex;
+                gap: 30px;
+                justify-content: center;
+                margin: 10px;
+                font-size: 14px;
+            }
+            .nav .contact {
+                cursor: pointer;
+            }
+            
+            
+            .head p {
+                margin: 0;
+                font-size: 36px;
+                font-weight: bold;
+            }
+
+            .head p:nth-child(2) {
+                font-size: 24px;
+                font-weight: normal;
+                margin-top: 10px;
+            }
+            .section1{
+                margin-top: 100px;
+                text-align: center;
+            }
+            .logo {
+                font-size: 24px;
+                font-weight: bold;
+            }
+            
+            button{
+                padding: 20px;
+                background-color: darkcyan;
+                color: white;
+                border-color: white;
+            }
+            .content{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 20px 50px;
+                font-size: 24px;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="content">
+        <div class="logo">Kevin</div>
+        <div class="nav">
+        <div class="contact">HOME</div>
+        <div class="contact">ABOUT US</div>
+        <div class="contact">SERVICES</div>
+        <div class="contact">PORTFOLIO</div>
+        <div class="contact">TESTIMONIALS</div>
+        <div class="contact">CONTACT</div>
+    </div>
+</div>
+        <div class="section1">
+        <center>
+            <div class="head">
+                <p>Kevin petter</p>
+                <p>I am W|</p>
+            </div>
+        </center>
+        <div class="heading">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,Facere ipsa necessita bus voluptate.Dalores sad neque.<br>
+                accusantium lusta inventore harum qulbusdam,aspernatur,ullam vero ea eos ipsam tenetur dolore qul voluptatiquitbus!
+             </p>
+        </div>
+        <center>
+            <button type="button">VIEW MY WORK</button>
+        </center>
+    </div>
+    </body>
+</html>
